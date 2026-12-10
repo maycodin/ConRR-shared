@@ -1,0 +1,53 @@
+---
+title: "Our Shared Research Document"
+author: "Doaa and Friend"
+date: "2026"
+output:
+  bookdown::html_document2: default
+  bookdown::word_document2: default
+bibliography: refs.bib
+csl: vancouver-nlm.csl
+link-citations: true
+---
+
+
+
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+```
+
+## Abstract
+
+## Introduction
+Agreement between clinical measurements is important [@Bland1986].
+
+You can cite one paper [@Neumann:tdp43:06]
+
+Cite multplie papers [@King:sample_size:08;@Banerjee:beyond_kappa:99]
+
+## Task
+
+### Add more references
+
+If you are not familiar with BibTeX, that is the format of `ref.bib`. Many journal pages let you export citations in BibTeX format.
+
+If you use a citation manager (e.g. Mendely), it can export in this format.
+
+### Change the citation/reference style
+
+The `.csl` file defines how references and citations appear, change to some of the other options provided (or find your own online).
+
+
+
+
+## Discussion
+
+We have learnt something.
+
+
+
+
+## References
+
